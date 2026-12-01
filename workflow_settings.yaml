@@ -1,0 +1,4 @@
+defaultProject: data-science-exp-498322
+defaultDataset: dataform
+defaultAssertionDataset: dataform_assertions
+dataformCoreVersion: 3.0.52
